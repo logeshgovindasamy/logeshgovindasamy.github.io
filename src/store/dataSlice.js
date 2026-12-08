@@ -26,7 +26,7 @@ const initialState = {
     { category: 'Front-End', items: ['HTML', 'CSS', 'JavaScript', 'React', 'Tailwind CSS'] },
     { category: 'Back-End / Learning', items: ['Spring Boot', 'Full Stack Java'] },
     { category: 'Database', items: ['SQL', 'JDBC', 'DynomoDB'] },
-    { category: 'Tools', items: ['GitHub', 'Git', 'Postman', 'VS Code'] },
+    { category: 'Tools', items: ['GitHub', 'Git', 'Postman', 'VS Code','Spring Suite Tool'] },
   ],
   education: [
     {
@@ -82,6 +82,16 @@ const initialState = {
         'Built ML models to improve recommendation accuracy and user engagement.',
         'Developed scalable NLP pipelines for automated content moderation.',
         'Designed automated A/B testing infrastructure for real-time model evaluation.',
+      ],
+    },
+     {
+      id: 4,
+      role: 'Analyst',
+      company: 'Bornfire Innovations Pvt Ltd, Salem',
+      period: 'Working',
+      description: [
+        'Java full stack developer with hands-on experience in full stack application development across the banking and financial domain.',
+        ' Skilled at translating business needs into scalable solutions through client requirement analysis, database design and optimization, deployment and release management, and rapid production issue troubleshooting.'
       ],
     },
   ],
