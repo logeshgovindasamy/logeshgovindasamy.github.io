@@ -73,17 +73,17 @@ const initialState = {
         'utilizing an optimized Single-Table Design patterns',
       ],
     },
-    {
-      id: 3,
-      role: 'Artificial Intelligence (Intern)',
-      company: 'Fantasy Solution',
-      period: 'Apr 2024 - Jun 2024',
-      description: [
-        'Built ML models to improve recommendation accuracy and user engagement.',
-        'Developed scalable NLP pipelines for automated content moderation.',
-        'Designed automated A/B testing infrastructure for real-time model evaluation.',
-      ],
-    },
+    // {
+    //   id: 3,
+    //   role: 'Artificial Intelligence (Intern)',
+    //   company: 'Fantasy Solution',
+    //   period: 'Apr 2024 - Jun 2024',
+    //   description: [
+    //     'Built ML models to improve recommendation accuracy and user engagement.',
+    //     'Developed scalable NLP pipelines for automated content moderation.',
+    //     'Designed automated A/B testing infrastructure for real-time model evaluation.',
+    //   ],
+    // },
      {
       id: 4,
       role: 'Analyst',
